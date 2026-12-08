@@ -2,7 +2,7 @@ module github.com/poseidon/matchbox
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/coreos/butane v0.29.0
